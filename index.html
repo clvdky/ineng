@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InEng — Курсы английского языка в Алматы</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Nunito+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#" class="logo">
+        <span class="logo__in">In</span><span class="logo__eng">Eng</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#about" class="nav__link">О нас</a>
+        <a href="#programs" class="nav__link">Программы</a>
+        <a href="#prices" class="nav__link">Цены</a>
+        <a href="#contacts" class="nav__link">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="tel:+77079560486" class="header__phone">+7 (707) 956-04-86</a>
+        <a href="https://wa.me/77079560486" class="header__cta" target="_blank">
+          <span>Записаться</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <button class="burger" id="burger">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ═══════════════ HERO ═══════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero__left">
+      <div class="hero__left-content">
+        <div class="hero__eyebrow">
+          <span class="hero__dot"></span>
+          Алматы · Английский язык
+        </div>
+        <h1 class="hero__title">
+          Говори<br>
+          <em>свободно.</em><br>
+          Живи ярко.
+        </h1>
+        <p class="hero__subtitle">Курсы английского с нуля до уровня C1 — онлайн и офлайн. Первый урок бесплатно.</p>
+
+        <div class="hero__actions">
+          <a href="https://wa.me/77079560486" class="btn-hero" target="_blank">
+            Бесплатный урок
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#programs" class="btn-hero-ghost">Программы</a>
+        </div>
+
+        <div class="hero__stats">
+          <div class="hero__stat">
+            <span class="hero__stat-n">5+</span>
+            <span class="hero__stat-l">лет опыта</span>
+          </div>
+          <div class="hero__divider"></div>
+          <div class="hero__stat">
+            <span class="hero__stat-n">3 000+</span>
+            <span class="hero__stat-l">выпускников</span>
+          </div>
+          <div class="hero__divider"></div>
+          <div class="hero__stat">
+            <span class="hero__stat-n">95%</span>
+            <span class="hero__stat-l">достигают цели</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__right">
+      <div class="hero__photo-wrap">
+        <img
+          src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=900&q=85&auto=format&fit=crop"
+          alt="Студенты InEng"
+          class="hero__photo"
+          loading="eager"
+        />
+        <div class="hero__photo-overlay"></div>
+
+        <!-- Floating glass cards -->
+        <div class="hero__badge hero__badge--1">
+          <div class="hero__badge-icon">🎓</div>
+          <div>
+            <strong>General English</strong>
+            <span>A1 — C1</span>
+          </div>
+        </div>
+
+        <div class="hero__badge hero__badge--2">
+          <div class="hero__badge-icon">📈</div>
+          <div>
+            <strong>IELTS 7.0+</strong>
+            <span>Сдали с 1 попытки</span>
+          </div>
+        </div>
+
+        <div class="hero__badge hero__badge--3">
+          <div class="hero__badge-check">✓</div>
+          <span>Сертификат CELTA</span>
+        </div>
+      </div>
+
+      <!-- Background decorations -->
+      <div class="hero__ring hero__ring--1"></div>
+      <div class="hero__ring hero__ring--2"></div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero__scroll">
+      <span>Прокрутите</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ LOGOS / TRUST BAR ═══════════════ -->
+  <div class="trustbar">
+    <div class="trustbar__inner">
+      <span class="trustbar__label">Учебники ведущих издательств:</span>
+      <div class="trustbar__items">
+        <span>Cambridge University Press</span>
+        <span class="trustbar__sep">·</span>
+        <span>Oxford University Press</span>
+        <span class="trustbar__sep">·</span>
+        <span>Pearson Education</span>
+        <span class="trustbar__sep">·</span>
+        <span>National Geographic Learning</span>
+        <span class="trustbar__sep">·</span>
+        <span>Macmillan Education</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════ ABOUT / WHY ═══════════════ -->
+  <section class="about" id="about">
+    <div class="about__container">
+      <div class="about__visual">
+        <div class="about__img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=700&q=85&auto=format&fit=crop"
+            alt="Занятия в InEng"
+            class="about__img"
+            loading="lazy"
+          />
+        </div>
+        <div class="about__img-accent">
+          <div class="about__badge-big">
+            <span class="about__badge-num">5★</span>
+            <span>Рейтинг<br>студентов</span>
+          </div>
+        </div>
+        <div class="about__dots"></div>
+      </div>
+
+      <div class="about__content">
+        <span class="section-eyebrow">Почему InEng</span>
+        <h2 class="section-title">Обучение, которое<br>даёт <em>реальный</em> результат</h2>
+        <p class="about__lead">Мы не просто учим грамматику — мы создаём среду, где английский становится частью вашей жизни.</p>
+
+        <div class="features">
+          <div class="feature">
+            <div class="feature__icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <div>
+              <h3>Сертифицированные преподаватели</h3>
+              <p>CELTA, DELTA, опыт от 5 лет. Носители языка и профессиональные педагоги.</p>
+            </div>
+          </div>
+          <div class="feature">
+            <div class="feature__icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <h3>Гибкое расписание</h3>
+              <p>Утро, вечер, выходные. Онлайн или в центре Алматы — как вам удобно.</p>
+            </div>
+          </div>
+          <div class="feature">
+            <div class="feature__icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div>
+              <h3>Мини-группы</h3>
+              <p>Не более 10 студентов. Каждый получает внимание и живую практику.</p>
+            </div>
+          </div>
+          <div class="feature">
+            <div class="feature__icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <div>
+              <h3>Измеримый прогресс</h3>
+              <p>Ежемесячный тест уровня, отчёт о прогрессе, личный кабинет студента.</p>
+            </div>
+          </div>
+          <div class="feature">
+            <div class="feature__icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <div>
+              <h3>Разговорная практика</h3>
+              <p>Каждый урок — живое общение. Говорение с первого занятия, не через год.</p>
+            </div>
+          </div>
+          <div class="feature">
+            <div class="feature__icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            </div>
+            <div>
+              <h3>Официальный сертификат</h3>
+              <p>Документ о прохождении курса InEng по окончании каждого уровня.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ PROGRAMS ═══════════════ -->
+  <section class="programs" id="programs">
+    <div class="programs__container">
+      <div class="programs__head">
+        <span class="section-eyebrow">Наши программы</span>
+        <h2 class="section-title">Курс для каждой цели</h2>
+        <p class="programs__desc">От первых слов до свободного владения — найдите свою программу</p>
+      </div>
+
+      <div class="programs__grid">
+
+        <div class="pcard pcard--wide">
+          <div class="pcard__tag">Популярный</div>
+          <div class="pcard__num">01</div>
+          <div class="pcard__content">
+            <div class="pcard__icon">🌍</div>
+            <h3>General English</h3>
+            <p class="pcard__level">A1 → C1</p>
+            <p>Комплексный курс: говорение, слух, чтение, письмо. Учебники Cambridge и Oxford.</p>
+            <ul>
+              <li>Группы 6–10 человек</li>
+              <li>80 мин / занятие</li>
+              <li>2–3 раза в неделю</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/77079560486" class="pcard__btn" target="_blank">Записаться →</a>
+        </div>
+
+        <div class="pcard">
+          <div class="pcard__num">02</div>
+          <div class="pcard__content">
+            <div class="pcard__icon">📊</div>
+            <h3>IELTS / TOEFL</h3>
+            <p class="pcard__level">Экзаменационный</p>
+            <p>Все секции, стратегии, пробные тесты. 95% студентов получают целевой балл.</p>
+            <ul>
+              <li>До 8 человек</li>
+              <li>90 мин / занятие</li>
+              <li>3 раза в неделю</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/77079560486" class="pcard__btn" target="_blank">Записаться →</a>
+        </div>
+
+        <div class="pcard">
+          <div class="pcard__num">03</div>
+          <div class="pcard__content">
+            <div class="pcard__icon">💼</div>
+            <h3>Business English</h3>
+            <p class="pcard__level">B1 → C1</p>
+            <p>Переговоры, переписка, презентации. Реальные кейсы из бизнеса.</p>
+            <ul>
+              <li>До 8 человек</li>
+              <li>80 мин / занятие</li>
+              <li>2 раза в неделю</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/77079560486" class="pcard__btn" target="_blank">Записаться →</a>
+        </div>
+
+        <div class="pcard">
+          <div class="pcard__num">04</div>
+          <div class="pcard__content">
+            <div class="pcard__icon">👶</div>
+            <h3>Kids English</h3>
+            <p class="pcard__level">5–12 лет</p>
+            <p>Игры, песни, творчество. Дети учат язык с удовольствием и без стресса.</p>
+            <ul>
+              <li>5–8 детей</li>
+              <li>60 мин / занятие</li>
+              <li>2–3 раза в неделю</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/77079560486" class="pcard__btn" target="_blank">Записаться →</a>
+        </div>
+
+        <div class="pcard">
+          <div class="pcard__num">05</div>
+          <div class="pcard__content">
+            <div class="pcard__icon">🎓</div>
+            <h3>Teen English</h3>
+            <p class="pcard__level">13–17 лет</p>
+            <p>Для школьников и поступающих за рубеж. Современные темы и форматы.</p>
+            <ul>
+              <li>6–10 человек</li>
+              <li>80 мин / занятие</li>
+              <li>2–3 раза в неделю</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/77079560486" class="pcard__btn" target="_blank">Записаться →</a>
+        </div>
+
+        <div class="pcard pcard--dark">
+          <div class="pcard__num">06</div>
+          <div class="pcard__content">
+            <div class="pcard__icon">👤</div>
+            <h3>Индивидуально</h3>
+            <p class="pcard__level">Любой уровень</p>
+            <p>1 на 1 с преподавателем. Персональная программа, максимальный прогресс.</p>
+            <ul>
+              <li>60–90 мин / занятие</li>
+              <li>Любое расписание</li>
+              <li>Любое направление</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/77079560486" class="pcard__btn" target="_blank">Записаться →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ PRICES ═══════════════ -->
+  <section class="prices" id="prices">
+    <div class="prices__container">
+      <div class="prices__head">
+        <span class="section-eyebrow">Стоимость</span>
+        <h2 class="section-title">Прозрачные цены</h2>
+        <p>Никаких скрытых платежей. Оплата помесячно.</p>
+      </div>
+
+      <div class="prices__grid">
+
+        <div class="pricecard">
+          <div class="pricecard__course">General English</div>
+          <div class="pricecard__amount">35 000<span>₸/мес</span></div>
+          <div class="pricecard__freq">2 раза в неделю · Группа</div>
+          <ul class="pricecard__list">
+            <li>8 занятий в месяц</li>
+            <li>Материалы включены</li>
+            <li>Домашние задания</li>
+            <li>Тест прогресса</li>
+          </ul>
+          <a href="https://wa.me/77079560486" class="pricecard__btn" target="_blank">Начать</a>
+        </div>
+
+        <div class="pricecard pricecard--hero">
+          <div class="pricecard__label">Лучший выбор</div>
+          <div class="pricecard__course">IELTS / TOEFL</div>
+          <div class="pricecard__amount">45 000<span>₸/мес</span></div>
+          <div class="pricecard__freq">3 раза в неделю · Мини-группа</div>
+          <ul class="pricecard__list">
+            <li>12 занятий в месяц</li>
+            <li>Материалы включены</li>
+            <li>Пробные экзамены</li>
+            <li>Разбор ошибок</li>
+            <li>Онлайн-платформа</li>
+          </ul>
+          <a href="https://wa.me/77079560486" class="pricecard__btn" target="_blank">Начать</a>
+        </div>
+
+        <div class="pricecard">
+          <div class="pricecard__course">Business English</div>
+          <div class="pricecard__amount">40 000<span>₸/мес</span></div>
+          <div class="pricecard__freq">2 раза в неделю · Группа</div>
+          <ul class="pricecard__list">
+            <li>8 занятий в месяц</li>
+            <li>Бизнес-материалы</li>
+            <li>Практические кейсы</li>
+            <li>Сертификат</li>
+          </ul>
+          <a href="https://wa.me/77079560486" class="pricecard__btn" target="_blank">Начать</a>
+        </div>
+
+        <div class="pricecard">
+          <div class="pricecard__course">Kids / Teen</div>
+          <div class="pricecard__amount">30 000<span>₸/мес</span></div>
+          <div class="pricecard__freq">2 раза в неделю · Группа</div>
+          <ul class="pricecard__list">
+            <li>8 занятий в месяц</li>
+            <li>Материалы включены</li>
+            <li>Отчёт родителям</li>
+            <li>Игровой формат</li>
+          </ul>
+          <a href="https://wa.me/77079560486" class="pricecard__btn" target="_blank">Начать</a>
+        </div>
+
+        <div class="pricecard">
+          <div class="pricecard__course">Индивидуально</div>
+          <div class="pricecard__amount">от 8 000<span>₸/урок</span></div>
+          <div class="pricecard__freq">1 на 1 · Гибкое расписание</div>
+          <ul class="pricecard__list">
+            <li>Любое направление</li>
+            <li>Персональная программа</li>
+            <li>Оплата по занятиям</li>
+            <li>Без контракта</li>
+          </ul>
+          <a href="https://wa.me/77079560486" class="pricecard__btn" target="_blank">Начать</a>
+        </div>
+
+      </div>
+
+      <div class="prices__gift">
+        <span class="prices__gift-icon">🎁</span>
+        <p>Первый пробный урок — <strong>бесплатно</strong> для новых студентов</p>
+        <a href="https://wa.me/77079560486" target="_blank">Записаться →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ STEPS ═══════════════ -->
+  <section class="steps">
+    <div class="steps__container">
+      <div class="steps__head">
+        <span class="section-eyebrow">Как начать</span>
+        <h2 class="section-title">4 шага до<br>первого урока</h2>
+      </div>
+      <div class="steps__track">
+        <div class="stp">
+          <div class="stp__num">01</div>
+          <h3>Заявка</h3>
+          <p>Напишите в WhatsApp или заполните форму. Ответим за 15 минут.</p>
+        </div>
+        <div class="stp__line"></div>
+        <div class="stp">
+          <div class="stp__num">02</div>
+          <h3>Тест уровня</h3>
+          <p>Бесплатный онлайн-тест. Точно определим ваш уровень английского.</p>
+        </div>
+        <div class="stp__line"></div>
+        <div class="stp">
+          <div class="stp__num">03</div>
+          <h3>Пробный урок</h3>
+          <p>Бесплатное первое занятие. Знакомство с преподавателем и форматом.</p>
+        </div>
+        <div class="stp__line"></div>
+        <div class="stp">
+          <div class="stp__num">04</div>
+          <h3>Учёба</h3>
+          <p>Выбираете расписание, оплачиваете и стартуете. Всё просто.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ REVIEWS ═══════════════ -->
+  <section class="reviews" id="reviews">
+    <div class="reviews__container">
+      <div class="reviews__head">
+        <span class="section-eyebrow">Отзывы</span>
+        <h2 class="section-title">Студенты<br>о нас</h2>
+      </div>
+
+      <div class="reviews__grid">
+
+        <div class="rcard rcard--big">
+          <div class="rcard__quote">"</div>
+          <p>За 6 месяцев я поднялась с A2 до B2. Преподаватель Айгерим — просто находка, очень терпеливая и профессиональная. Теперь спокойно общаюсь с иностранными коллегами на работе.</p>
+          <div class="rcard__foot">
+            <div class="rcard__avatar">А</div>
+            <div>
+              <strong>Алия Б.</strong>
+              <span>General English</span>
+            </div>
+            <div class="rcard__stars">★★★★★</div>
+          </div>
+        </div>
+
+        <div class="rcard">
+          <div class="rcard__quote">"</div>
+          <p>Готовился к IELTS с нуля. Набрал 7.0 с первой попытки! Очень структурированная программа, много практики.</p>
+          <div class="rcard__foot">
+            <div class="rcard__avatar">Д</div>
+            <div>
+              <strong>Данияр С.</strong>
+              <span>IELTS Prep</span>
+            </div>
+            <div class="rcard__stars">★★★★★</div>
+          </div>
+        </div>
+
+        <div class="rcard">
+          <div class="rcard__quote">"</div>
+          <p>Мой сын учится в Kids English уже год. Уже читает книги на английском и смотрит мультики без перевода!</p>
+          <div class="rcard__foot">
+            <div class="rcard__avatar">М</div>
+            <div>
+              <strong>Мурат Т.</strong>
+              <span>Kids English</span>
+            </div>
+            <div class="rcard__stars">★★★★★</div>
+          </div>
+        </div>
+
+        <div class="rcard">
+          <div class="rcard__quote">"</div>
+          <p>Business English помог мне получить повышение. Теперь веду переговоры с партнёрами из США без переводчика.</p>
+          <div class="rcard__foot">
+            <div class="rcard__avatar">С</div>
+            <div>
+              <strong>Сауле Н.</strong>
+              <span>Business English</span>
+            </div>
+            <div class="rcard__stars">★★★★★</div>
+          </div>
+        </div>
+
+        <div class="rcard rcard--big">
+          <div class="rcard__quote">"</div>
+          <p>Онлайн-формат оказался очень удобным. Занимаюсь из дома, экономлю время на дорогу. Качество ничуть не хуже офлайна. Уже на B1, до конца года — B2.</p>
+          <div class="rcard__foot">
+            <div class="rcard__avatar">Г</div>
+            <div>
+              <strong>Гульнара А.</strong>
+              <span>General English (онлайн)</span>
+            </div>
+            <div class="rcard__stars">★★★★★</div>
+          </div>
+        </div>
+
+        <div class="rcard">
+          <div class="rcard__quote">"</div>
+          <p>Пришёл с нулевым уровнем — сейчас уже B1. Атмосфера дружелюбная, никогда не стыдно ошибиться.</p>
+          <div class="rcard__foot">
+            <div class="rcard__avatar">Е</div>
+            <div>
+              <strong>Ерлан К.</strong>
+              <span>General English</span>
+            </div>
+            <div class="rcard__stars">★★★★★</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ CTA ═══════════════ -->
+  <section class="cta-section">
+    <div class="cta-section__inner">
+      <div class="cta-section__img">
+        <img
+          src="https://images.unsplash.com/photo-1546410531-bb4caa6b424d?w=800&q=85&auto=format&fit=crop"
+          alt="Студент InEng"
+          loading="lazy"
+        />
+        <div class="cta-section__img-overlay"></div>
+      </div>
+      <div class="cta-section__content">
+        <span class="section-eyebrow section-eyebrow--light">Начните сейчас</span>
+        <h2>Первый урок —<br>бесплатно</h2>
+        <p>Приходите на пробное занятие без обязательств. Познакомьтесь с преподавателем и форматом.</p>
+        <a href="https://wa.me/77079560486" class="btn-hero" target="_blank">
+          Записаться в WhatsApp
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="tel:+77079560486" class="cta-section__tel">+7 (707) 956-04-86</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ CONTACTS ═══════════════ -->
+  <section class="contacts" id="contacts">
+    <div class="contacts__container">
+      <div class="contacts__head">
+        <span class="section-eyebrow">Контакты</span>
+        <h2 class="section-title">Мы в Алматы</h2>
+      </div>
+
+      <div class="contacts__grid">
+        <div class="contacts__info">
+          <div class="cinfo">
+            <div class="cinfo__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <strong>Адрес</strong>
+              <p>г. Алматы, ул. Абая 10, офис 205</p>
+            </div>
+          </div>
+          <div class="cinfo">
+            <div class="cinfo__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.92a16 16 0 0 0 6.07 6.07l.95-.94a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16.92z"/></svg>
+            </div>
+            <div>
+              <strong>Телефон</strong>
+              <p><a href="tel:+77079560486">+7 (707) 956-04-86</a></p>
+            </div>
+          </div>
+          <div class="cinfo">
+            <div class="cinfo__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <div>
+              <strong>WhatsApp</strong>
+              <p><a href="https://wa.me/77079560486" target="_blank">Написать сейчас</a></p>
+            </div>
+          </div>
+          <div class="cinfo">
+            <div class="cinfo__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <strong>Режим работы</strong>
+              <p>Пн–Пт: 08:00–21:00<br>Сб–Вс: 09:00–18:00</p>
+            </div>
+          </div>
+
+          <div class="contacts__socials">
+            <a href="#" class="csocial">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              Instagram
+            </a>
+            <a href="https://wa.me/77079560486" class="csocial" target="_blank">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <div class="contacts__form-wrap">
+          <h3>Оставьте заявку</h3>
+          <p>Перезвоним в течение 15 минут</p>
+          <form id="contactForm" class="cform">
+            <div class="cform__field">
+              <input type="text" placeholder="Ваше имя" required />
+            </div>
+            <div class="cform__field">
+              <input type="tel" placeholder="Номер телефона" required />
+            </div>
+            <div class="cform__field">
+              <select>
+                <option value="">Выберите курс</option>
+                <option>General English</option>
+                <option>IELTS / TOEFL</option>
+                <option>Business English</option>
+                <option>Kids English</option>
+                <option>Teen English</option>
+                <option>Индивидуальные занятия</option>
+              </select>
+            </div>
+            <button type="submit" class="cform__btn">Отправить заявку</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo"><span>In</span>Eng</span>
+        <p>Курсы английского языка в Алматы</p>
+      </div>
+      <nav class="footer__nav">
+        <a href="#about">О нас</a>
+        <a href="#programs">Программы</a>
+        <a href="#prices">Цены</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="footer__right">
+        <a href="tel:+77079560486">+7 (707) 956-04-86</a>
+        <a href="https://wa.me/77079560486" target="_blank">WhatsApp</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2024 InEng — Все права защищены</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/77079560486" class="wa-btn" target="_blank">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
